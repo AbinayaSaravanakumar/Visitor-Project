@@ -1,0 +1,4 @@
+visitor-app/node_modules/
+ci-backend/vendor/
+ci-backend/.env
+ci-backend/writable/
