@@ -1,0 +1,138 @@
+/* 🌌 GLOBAL BACKGROUND */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+
+  background: url('https://4kwallpapers.com/images/walls/thumbs_3t/5381.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* 📦 CENTER CONTAINER */
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;   /* vertical center */
+  align-items: center;       /* horizontal center */
+  text-align: center;
+}
+
+/* 🏷 TITLE */
+.title {
+  color: white;
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* 🧊 GLASS FORM BOX */
+.glass-container {
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+
+  padding: 25px;
+  width: 300px;
+
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+/* ✍ INPUT FIELDS */
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+
+  border: none;
+  border-radius: 8px;
+
+  background: rgba(255,255,255,0.2);
+  color: white;              /* ✅ TEXT VISIBLE */
+  font-size: 14px;
+  outline: none;
+}
+
+/* placeholder */
+input::placeholder {
+  color: #ddd;
+}
+
+/* focus effect */
+input:focus {
+  background: rgba(255,255,255,0.3);
+}
+
+/* 🔘 BUTTON */
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: linear-gradient(45deg, #4facfe, #00f2fe);
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* hover */
+button:hover {
+  transform: scale(1.05);
+}
+
+/* 🧾 TABLE (GLASS STYLE) */
+.glass-table {
+  margin-top: 25px;
+  width: 80%;
+
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+
+  color: white;
+}
+
+/* table header */
+.glass-table th {
+  padding: 12px;
+  background: rgba(0,0,0,0.3);
+  font-weight: bold;
+}
+
+/* table data */
+.glass-table td {
+  padding: 10px;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+/* 🗑 DELETE BUTTON */
+.delete {
+  background: #ff4d4d;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.delete:hover {
+  background: #cc0000;
+}
+.error {
+  color: red;
+  font-size: 13px;
+  text-align: left;
+  margin-top: -5px;
+  margin-bottom: 8px;
+}
